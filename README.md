@@ -10,10 +10,10 @@ sales representative.
 ## Business Questions
 
 - How does call volume vary across sales branches?
-- 
+  
 - What are the most common reasons for calls?
-- 
+  
 - Which five sales representatives made the most outbound calls?
-- 
+  
 - Which representatives had the highest call activity between 2 and 5 p.m.?
 
